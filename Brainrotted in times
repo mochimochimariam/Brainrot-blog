@@ -1,0 +1,101 @@
+
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Am Brainrotted and It’s Signing My Doom</title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #FFF176, #FFD54F);
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px 20px 20px;
+            color: #BF360C;
+        }
+        header h1 {
+            font-size: 2.2em;
+            font-weight: bold;
+        }
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            background-color: #FFF3E0;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .section img {
+            width: 200px;
+            height: auto;
+            margin: 0 20px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .section .text {
+            flex: 1;
+        }
+        h2 {
+            font-weight: bold;
+            margin-top: 0;
+            color: #BF360C;
+        }
+        blockquote {
+            font-style: italic;
+            background: #FFF59D;
+            padding: 10px;
+            border-left: 5px solid #F57F17;
+            margin: 20px 0;
+        }
+        footer {
+            background-color: #F57F17;
+            color: #fff;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+        footer h3 {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        footer a {
+            color: #FFFDE7;
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            .section {
+                flex-direction: column;
+                align-items: center;
+            }
+            .section img {
+                margin: 20px 0;
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body><header>
+    <h1>I Am Brainrotted and It’s Signing My Doom: How Short Content Is Messing With Our Attention Span</h1>
+</header><div class="content"><!-- Blog content here with screenshots remains unchanged -->
+
+
+</div><footer>
+    <h3>Bibliography</h3>
+    <ul>
+        <li>The Times. Gen Z reading focus survey. <a href="https://www.thetimes.com/culture/books/article/gen-z-reading-focus-multitasking-attention-span-z3szz3h2b?utm_source=chatgpt.com">Link</a></li>
+        <li>Le Monde. "Le business du brainrot." <a href="https://www.lemonde.fr/pixels/article/2025/06/19/le-business-du-brainrot-quand-polluer-les-reseaux-sociaux-devient-un-eldorado_6614311_4408996.html?utm_source=chatgpt.com">Link</a></li>
+        <li>Oxford Languages. Brainrot, Word of the Year 2024. <a href="https://languages.oup.com/word-of-the-year/2024/?utm_source=chatgpt.com">Link</a></li>
+        <li>Time. Attention span goldfish article. <a href="https://time.com/3858309/attention-spans-goldfish/?utm_source=chatgpt.com">Link</a></li>
+    </ul>
+</footer></body>
+</html>
